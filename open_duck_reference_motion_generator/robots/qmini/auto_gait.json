@@ -1,0 +1,16 @@
+{
+  "slow": 0.008,
+  "medium": 0.015,
+  "fast": 0.025,
+  "dx_max": [0, 0.03],
+  "dy_max": [0, 0.04],
+  "dtheta_max": [0, 0.4],
+  "min_sweep_x": -0.02,
+  "max_sweep_x": 0.03,
+  "min_sweep_y": -0.03,
+  "max_sweep_y": 0.03,
+  "min_sweep_theta": -0.3,
+  "max_sweep_theta": 0.3,
+  "sweep_xy_granularity": 0.02,
+  "sweep_theta_granularity": 0.1
+}

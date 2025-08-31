@@ -1,0 +1,8 @@
+{
+  "dx": 0.008,
+  "single_support_duration": 0.5,
+  "walk_foot_height": 0.015,
+  "walk_max_dx_forward": 0.01,
+  "walk_max_dx_backward": 0.008,
+  "double_support_ratio": 0.4
+}
